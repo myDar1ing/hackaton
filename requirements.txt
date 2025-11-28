@@ -1,0 +1,12 @@
+python-telegram-bot==20.7
+openai==1.13.3
+python-dotenv==1.0.1
+requests==2.31.0
+
+pydub==0.25.1
+
+Pillow==10.2.0
+
+aiofiles==23.2.1
+
+loguru==0.7.2
